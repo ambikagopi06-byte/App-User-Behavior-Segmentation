@@ -1,0 +1,5 @@
+Cluster,sessions_per_week,avg_session_duration_min,daily_active_minutes,feature_clicks_per_session,notifications_opened_per_week,in_app_search_count,pages_viewed_per_session,days_since_last_login,churn_risk_score,engagement_score
+0,7.98,10.19,45.46,12.06,5.0,3.96,20.19,22.33,0.49,64.99
+1,8.05,29.67,44.79,11.96,4.96,3.97,14.15,22.06,0.5,65.18
+2,7.9,10.48,45.3,12.01,4.94,4.02,9.35,21.28,0.78,64.97
+3,8.1,10.65,44.87,11.99,5.07,4.04,9.17,22.45,0.23,64.72
